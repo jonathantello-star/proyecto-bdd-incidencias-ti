@@ -1,0 +1,52 @@
+[
+    {
+        "_id": "6b1c24346ce43eec80d906e7",
+        "fecha_hora": "2026-12-11T16:26:28.318000",
+        "direccion": "BENCHMARK_PG_A_MONGO",
+        "estrategia_conflicto": "bulk_upsert",
+        "registros_sincronizados": 1000,
+        "pg_a_mongo": 1000,
+        "mongo_a_pg": 0,
+        "conflictos_resueltos": 0,
+        "detalle_conflictos": [],
+        "errores": [],
+        "duracion_ms": 125.02,
+        "estado": "OK",
+        "nota": "Prueba RNF-1 con 1000 registros (CUMPLE < 2s)"
+    },
+    {
+        "_id": "6b1c23916ce43eec80d906e6",
+        "fecha_hora": "2026-12-11T16:23:45.058000",
+        "direccion": "AMBAS",
+        "estrategia_conflicto": "last_write_wins",
+        "registros_sincronizados": 7,
+        "pg_a_mongo": 5,
+        "mongo_a_pg": 2,
+        "conflictos_resueltos": 1,
+        "detalle_conflictos": [
+            {
+                "ticket_codigo": "INC-2026-001",
+                "ganador": "mongodb",
+                "motivo": "\u00daltima actualizaci\u00f3n: Mongo (2026-12-11T16:22:01.865000+00:00) > PG (2026-12-11T16:21:19.378163+00:00)",
+                "campos_en_conflicto": [
+                    "estado"
+                ]
+            }
+        ],
+        "errores": [],
+        "duracion_ms": 33.71,
+        "estado": "OK",
+        "nota": "Sincronizaci\u00f3n manual ejecutada"
+    },
+    {
+        "_id": "6b1c202d24749f1c96c54449",
+        "fecha_hora": "2026-12-11T16:09:17.373000",
+        "direccion": "INICIALIZACION",
+        "registros_sincronizados": 0,
+        "conflictos_resueltos": 0,
+        "errores": [],
+        "duracion_ms": 0,
+        "estado": "OK",
+        "nota": "Colecci\u00f3n inicializada y lista para registrar sincronizaciones"
+    }
+]

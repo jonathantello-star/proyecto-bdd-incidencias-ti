@@ -1,0 +1,9 @@
+{
+    "total_postgresql": 8,
+    "total_mongodb": 8,
+    "sincronizados": 8,
+    "solo_en_postgresql": [],
+    "solo_en_mongodb": [],
+    "cantidad_conflictos": 0,
+    "conflictos": []
+}
